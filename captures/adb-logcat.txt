@@ -1,0 +1,2 @@
+﻿--------- beginning of main
+12-09 10:04:26.887  2867  2867 I NativeFrameProc: Sobel 640x480 using 4 thread(s) in 121.84 ms

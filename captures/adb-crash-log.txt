@@ -1,0 +1,359 @@
+﻿=== LOGCAT -b crash ===
+--------- beginning of crash
+12-09 10:04:53.434  3217  3217 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0 in tid 3217 (nativeframeproc), pid 3217 (nativeframeproc)
+12-09 10:04:59.393  3305  3305 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-09 10:04:59.393  3305  3305 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys'
+12-09 10:04:59.393  3305  3305 F DEBUG   : Revision: '0'
+12-09 10:04:59.393  3305  3305 F DEBUG   : ABI: 'x86_64'
+12-09 10:04:59.393  3305  3305 F DEBUG   : Timestamp: 2026-12-09 10:04:54.055480700+0530
+12-09 10:04:59.394  3305  3305 F DEBUG   : Process uptime: 7s
+12-09 10:04:59.394  3305  3305 F DEBUG   : Cmdline: com.example.nativeframeproc
+12-09 10:04:59.394  3305  3305 F DEBUG   : pid: 3217, tid: 3217, name: nativeframeproc  >>> com.example.nativeframeproc <<<
+12-09 10:04:59.394  3305  3305 F DEBUG   : uid: 10210
+12-09 10:04:59.394  3305  3305 F DEBUG   : signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000000000000000
+12-09 10:04:59.394  3305  3305 F DEBUG   : Cause: null pointer dereference
+12-09 10:04:59.394  3305  3305 F DEBUG   :     rax 0000000000000000  rbx 000072c6a152e7b0  rcx 000000000000496d  rdx 0000000000000002
+12-09 10:04:59.394  3305  3305 F DEBUG   :     r8  00007fff2d5f6080  r9  00007fff2d5f60a0  r10 0000000000011c92  r11 0000000000000213
+12-09 10:04:59.394  3305  3305 F DEBUG   :     r12 00007fff2d57c380  r13 000072c6a152e858  r14 00007fff2d57c6b0  r15 00007fff2d57c6b0
+12-09 10:04:59.394  3305  3305 F DEBUG   :     rdi 0000000000001337  rsi 000072c628b624f5
+12-09 10:04:59.394  3305  3305 F DEBUG   :     rbp 00007fff2d57c170  rsp 00007fff2d57c158  rip 000072c628b72e28
+12-09 10:04:59.394  3305  3305 F DEBUG   : 59 total frames
+12-09 10:04:59.394  3305  3305 F DEBUG   : backtrace:
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #00 pc 000000000002ae28  /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!libnativeframeproc.so (offset 0xbd0000) (BuildId: 0a02b4f01e23062063c4ca6d4b53fcfd362b7ad3)
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #01 pc 000000000002adf9  /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!libnativeframeproc.so (offset 0xbd0000) (frameproc::trigger_deliberate_crash(int)+25) (BuildId: 0a02b4f01e23062063c4ca6d4b53fcfd362b7ad3)
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #02 pc 000000000002a657  /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!libnativeframeproc.so (offset 0xbd0000) (Java_com_example_nativeframeproc_NativeFrameProcessor_nativeTriggerCrash+55) (BuildId: 0a02b4f01e23062063c4ca6d4b53fcfd362b7ad3)
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #03 pc 000000000022b5eb  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+219) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #04 pc 0000000000212154  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #05 pc 0000000000474bf5  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #06 pc 00000000005f92f3  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2339) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #07 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.397  3305  3305 F DEBUG   :       #08 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.397  3305  3305 F DEBUG   :       #09 pc 00000000000042f4  <anonymous:72c8faa2f000> (com.example.nativeframeproc.MainActivity.onCreate+0)
+12-09 10:04:59.397  3305  3305 F DEBUG   :       #10 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #11 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #12 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #13 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #14 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #15 pc 00000000001de27c  /system/framework/framework.jar (android.app.Activity.performCreate+0)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #16 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #17 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #18 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #19 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #20 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #21 pc 00000000001de260  /system/framework/framework.jar (android.app.Activity.performCreate+0)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #22 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #23 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #24 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #25 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #26 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #27 pc 0000000000255254  /system/framework/framework.jar (android.app.Instrumentation.callActivityOnCreate+0)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #28 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #29 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #30 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #31 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #32 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #33 pc 00000000001cbfc0  /system/framework/framework.jar (android.app.ActivityThread.performLaunchActivity+0)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #34 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #35 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #36 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #37 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #38 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #39 pc 00000000001cbec8  /system/framework/framework.jar (android.app.ActivityThread.handleLaunchActivity+0)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #40 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #41 pc 0000000000987e6e  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+958) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #42 pc 000000000022b77c  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+140) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #43 pc 000000000020986d  /apex/com.android.art/lib64/libart.so (nterp_helper+3837) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #44 pc 00000000002fcd62  /system/framework/framework.jar (android.app.servertransaction.LaunchActivityItem.execute+170)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #45 pc 0000000000209808  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #46 pc 00000000002ff8e6  /system/framework/framework.jar (android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem+154)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #47 pc 0000000000209808  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #48 pc 00000000002ff972  /system/framework/framework.jar (android.app.servertransaction.TransactionExecutor.executeTransactionItems+70)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #49 pc 0000000000212154  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #50 pc 0000000000474bf5  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #51 pc 00000000005f92f3  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2339) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #52 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #53 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #54 pc 00000000002ff658  /system/framework/framework.jar (android.app.servertransaction.TransactionExecutor.execute+0)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #55 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #56 pc 0000000000987e6e  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+958) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #57 pc 000000000022b77c  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+140) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #58 pc 000000000006e8cb  [anon_shmem:dalvik-jit-code-cache] (offset 0x2000000)
+=== TOMBSTONE / NATIVE BACKTRACE ===
+
+12-09 10:04:44.842   602   628 V WindowManager: Sent Transition (#9) createdAt=12-09 10:04:43.844 via 
+request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=false 
+baseIntent=Intent { flg=0x10000000 cmp=com.example.nativeframeproc/.MainActivity } baseActivity=null topActivity=null 
+origActivity=null realActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} 
+numActivities=0 lastActiveTime=131545 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 
+defaultMinSize=220 token=WCT{RemoteToken{820768b Task{3998f89 #12 type=standard A=10210:com.example.nativeframeproc}}} 
+topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false 
+locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { 
+topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false 
+isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= 
+false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= 
+-1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false 
+isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden 
+freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, 
+debugId = 9 }
+12-09 10:04:44.842   602   628 V WindowManager:         {WCT{RemoteToken{820768b Task{3998f89 #12 type=standard 
+A=10210:com.example.nativeframeproc}}} m=CLOSE f=NONE leash=Surface(name=Task=12)/@0x9955976 sb=Rect(0, 0 - 720, 1280) 
+eb=Rect(0, 0 - 720, 1280) d=0 taskParent=-1},
+12-09 10:04:45.304   602   987 W WindowManager: Exception thrown during dispatchAppVisibility Window{f482af5 u0 
+com.example.nativeframeproc/com.example.nativeframeproc.MainActivity EXITING}
+12-09 10:04:47.349  1000  1000 D CarrierSvcBindHelper: onHandleForceStop: [com.example.nativeframeproc]
+12-09 10:04:48.118   602   686 I ActivityTaskManager: START u0 {flg=0x10000000 
+cmp=com.example.nativeframeproc/.MainActivity (has extras)} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) 
+result code=0
+12-09 10:04:48.125   853   921 V WindowManagerShell: Transition requested (#10): android.os.BinderProxy@83dd4c8 
+TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true 
+baseIntent=Intent { flg=0x10000000 cmp=com.example.nativeframeproc/.MainActivity } 
+baseActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} 
+topActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} origActivity=null 
+realActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} numActivities=1 
+lastActiveTime=163114 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 
+defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3d8b961} topActivityType=1 
+pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 
+displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{dc8ac86 com.example.nativeframeproc.MainActivity} 
+launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false 
+isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false 
+appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= 
+falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= 
+false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=720 topActivityLetterboxHeight=1280 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false 
+cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, 
+pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 10 }
+12-09 10:04:48.253   602   641 I ActivityManager: Start proc 3217:com.example.nativeframeproc/u0a210 for 
+next-top-activity {com.example.nativeframeproc/com.example.nativeframeproc.MainActivity}
+12-09 10:04:48.268   602   736 I AppsFilter: interaction: PackageSetting{2cfceba com.aistudio.jansaarthi.abcdx/10209} 
+-> PackageSetting{8942a1d com.example.nativeframeproc/10210} BLOCKED
+12-09 10:04:48.268   602   736 I AppsFilter: interaction: PackageSetting{327c4c8 
+com.android.microdroid.empty_payload/10207} -> PackageSetting{8942a1d com.example.nativeframeproc/10210} BLOCKED
+12-09 10:04:48.282  1069  1069 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=13, 
+baseIntent=Intent { flg=0x10000000 cmp=com.example.nativeframeproc/.MainActivity }
+12-09 10:04:48.355  3217  3217 I nativeframeproc: Late-enabling -Xcheck:jni
+12-09 10:04:48.479  3217  3217 I nativeframeproc: Using CollectorTypeCMC GC.
+12-09 10:04:48.482  3217  3217 W nativeframeproc: Unexpected CPU variant for x86: x86_64.
+12-09 10:04:48.482  3217  3217 W nativeframeproc: Known variants: atom, sandybridge, silvermont, goldmont, 
+goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-09 10:04:48.800  3217  3217 W ziparchive: Unable to open 
+'/data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.dm': No such file or 
+directory
+12-09 10:04:48.800  3217  3217 W ziparchive: Unable to open 
+'/data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.dm': No such file or 
+directory
+12-09 10:04:49.158   602  2387 D CoreBackPreview: Window{bce4b19 u0 Splash Screen com.example.nativeframeproc}: 
+Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@303a642, 
+mPriority=0, mIsAnimationCallback=false}
+12-09 10:04:50.218   602   628 V WindowManager: Sent Transition (#10) createdAt=12-09 10:04:48.098 via 
+request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true 
+baseIntent=Intent { flg=0x10000000 cmp=com.example.nativeframeproc/.MainActivity } 
+baseActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} 
+topActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} origActivity=null 
+realActivity=ComponentInfo{com.example.nativeframeproc/com.example.nativeframeproc.MainActivity} numActivities=1 
+lastActiveTime=163114 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 
+defaultMinSize=220 token=WCT{RemoteToken{87f379f Task{7fdaceb #13 type=standard A=10210:com.example.nativeframeproc}}} 
+topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{51750ec 
+com.example.nativeframeproc.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 
+isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 
+isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false 
+topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false 
+topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=720 
+topActivityLetterboxHeight=1280 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false 
+cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, 
+pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 10 }
+12-09 10:04:50.218   602   628 V WindowManager:         {WCT{RemoteToken{87f379f Task{7fdaceb #13 type=standard 
+A=10210:com.example.nativeframeproc}}} m=OPEN f=NONE leash=Surface(name=Task=13)/@0xdcd3a43 sb=Rect(0, 0 - 720, 1280) 
+eb=Rect(0, 0 - 720, 1280) d=0 taskParent=-1},
+12-09 10:04:50.507  1260  1266 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and 
+/data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk' with 1 weak 
+references
+12-09 10:04:52.187  3217  3217 D nativeloader: Configuring clns-7 for other apk 
+/data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk. 
+target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-l
+E7kCKbE73WIgDOjByLsmQ==/lib/x86_64:/data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByL
+smQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.nativeframeproc
+12-09 10:04:53.429  3217  3217 D nativeloader: Load /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE
+7kCKbE73WIgDOjByLsmQ==/base.apk!/lib/x86_64/libnativeframeproc.so using ns clns-7 from class loader (caller=/data/app/~
+~xerLCxbHqksYdGd-E_hXjQ==/com.example.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!classes5.dex): ok
+12-09 10:04:53.431  3217  3217 E NativeFrameProc: Triggering deliberate native SIGSEGV (magic=0x1337)
+12-09 10:04:53.434  3217  3217 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0 in tid 3217 
+(nativeframeproc), pid 3217 (nativeframeproc)
+12-09 10:04:59.394  3305  3305 F DEBUG   : Cmdline: com.example.nativeframeproc
+12-09 10:04:59.394  3305  3305 F DEBUG   : pid: 3217, tid: 3217, name: nativeframeproc  >>> 
+com.example.nativeframeproc <<<
+12-09 10:04:59.394  3305  3305 F DEBUG   : signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000000000000000
+12-09 10:04:59.394  3305  3305 F DEBUG   : backtrace:
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #00 pc 000000000002ae28  /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.exam
+ple.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!libnativeframeproc.so (offset 0xbd0000) (BuildId: 
+0a02b4f01e23062063c4ca6d4b53fcfd362b7ad3)
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #01 pc 000000000002adf9  /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.exam
+ple.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!libnativeframeproc.so (offset 0xbd0000) 
+(frameproc::trigger_deliberate_crash(int)+25) (BuildId: 0a02b4f01e23062063c4ca6d4b53fcfd362b7ad3)
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #02 pc 000000000002a657  /data/app/~~xerLCxbHqksYdGd-E_hXjQ==/com.exam
+ple.nativeframeproc-lE7kCKbE73WIgDOjByLsmQ==/base.apk!libnativeframeproc.so (offset 0xbd0000) 
+(Java_com_example_nativeframeproc_NativeFrameProcessor_nativeTriggerCrash+55) (BuildId: 
+0a02b4f01e23062063c4ca6d4b53fcfd362b7ad3)
+12-09 10:04:59.395  3305  3305 F DEBUG   :       #03 pc 000000000022b5eb  /apex/com.android.art/lib64/libart.so 
+(art_quick_generic_jni_trampoline+219) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #04 pc 0000000000212154  /apex/com.android.art/lib64/libart.so 
+(art_quick_invoke_stub+756) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #05 pc 0000000000474bf5  /apex/com.android.art/lib64/libart.so 
+(art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #06 pc 00000000005f92f3  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2339) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.396  3305  3305 F DEBUG   :       #07 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.397  3305  3305 F DEBUG   :       #08 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.397  3305  3305 F DEBUG   :       #09 pc 00000000000042f4  <anonymous:72c8faa2f000> 
+(com.example.nativeframeproc.MainActivity.onCreate+0)
+12-09 10:04:59.397  3305  3305 F DEBUG   :       #10 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #11 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, 
+art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #12 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #13 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #14 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #15 pc 00000000001de27c  /system/framework/framework.jar 
+(android.app.Activity.performCreate+0)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #16 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.398  3305  3305 F DEBUG   :       #17 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, 
+art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #18 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #19 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #20 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #21 pc 00000000001de260  /system/framework/framework.jar 
+(android.app.Activity.performCreate+0)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #22 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #23 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, 
+art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #24 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #25 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #26 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #27 pc 0000000000255254  /system/framework/framework.jar 
+(android.app.Instrumentation.callActivityOnCreate+0)
+12-09 10:04:59.399  3305  3305 F DEBUG   :       #28 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #29 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, 
+art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #30 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #31 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #32 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #33 pc 00000000001cbfc0  /system/framework/framework.jar 
+(android.app.ActivityThread.performLaunchActivity+0)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #34 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #35 pc 00000000005f85f7  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, 
+art::ShadowFrame*, art::JValue*)+103) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.400  3305  3305 F DEBUG   :       #36 pc 00000000005f92d9  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2313) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #37 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #38 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #39 pc 00000000001cbec8  /system/framework/framework.jar 
+(android.app.ActivityThread.handleLaunchActivity+0)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #40 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #41 pc 0000000000987e6e  /apex/com.android.art/lib64/libart.so 
+(artQuickToInterpreterBridge+958) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #42 pc 000000000022b77c  /apex/com.android.art/lib64/libart.so 
+(art_quick_to_interpreter_bridge+140) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #43 pc 000000000020986d  /apex/com.android.art/lib64/libart.so 
+(nterp_helper+3837) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #44 pc 00000000002fcd62  /system/framework/framework.jar 
+(android.app.servertransaction.LaunchActivityItem.execute+170)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #45 pc 0000000000209808  /apex/com.android.art/lib64/libart.so 
+(nterp_helper+3736) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #46 pc 00000000002ff8e6  /system/framework/framework.jar 
+(android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem+154)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #47 pc 0000000000209808  /apex/com.android.art/lib64/libart.so 
+(nterp_helper+3736) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #48 pc 00000000002ff972  /system/framework/framework.jar 
+(android.app.servertransaction.TransactionExecutor.executeTransactionItems+70)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #49 pc 0000000000212154  /apex/com.android.art/lib64/libart.so 
+(art_quick_invoke_stub+756) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #50 pc 0000000000474bf5  /apex/com.android.art/lib64/libart.so 
+(art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #51 pc 00000000005f92f3  /apex/com.android.art/lib64/libart.so (bool 
+art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned 
+short, bool, art::JValue*)+2339) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.402  3305  3305 F DEBUG   :       #52 pc 0000000000233101  /apex/com.android.art/lib64/libart.so (void 
+art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+14913) (BuildId: 
+62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #53 pc 000000000022d2e5  /apex/com.android.art/lib64/libart.so 
+(ExecuteSwitchImplAsm+5) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #54 pc 00000000002ff658  /system/framework/framework.jar 
+(android.app.servertransaction.TransactionExecutor.execute+0)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #55 pc 00000000005f1de9  /apex/com.android.art/lib64/libart.so 
+(art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) 
+(.__uniq.112435418011751916792819755956732575238)+505) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #56 pc 0000000000987e6e  /apex/com.android.art/lib64/libart.so 
+(artQuickToInterpreterBridge+958) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #57 pc 000000000022b77c  /apex/com.android.art/lib64/libart.so 
+(art_quick_to_interpreter_bridge+140) (BuildId: 62338b1c62e3991543c9b8b8bae2b361)
+12-09 10:04:59.403  3305  3305 F DEBUG   :       #58 pc 000000000006e8cb  [anon_shmem:dalvik-jit-code-cache] (offset 
+0x2000000)
+12-09 10:05:00.314   602  3395 W ActivityTaskManager:   Force finishing activity 
+com.example.nativeframeproc/.MainActivity
+12-09 10:05:00.342   602  3395 W ClientLifecycleManager:     TopResumedActivityChangeItem{mActivityToken=Token{a746a48 
+ActivityRecord{11b983a u0 com.example.nativeframeproc/.MainActivity t13 f}}},onTop=false}
+12-09 10:05:00.342   602  3395 W ClientLifecycleManager:     PauseActivityItem{mActivityToken=Token{a746a48 
+ActivityRecord{11b983a u0 com.example.nativeframeproc/.MainActivity t13 
+f}}},finished=true,userLeaving=false,dontReport=false,autoEnteringPip=false}
+12-09 10:05:00.591   602  1665 I ActivityManager: Process com.example.nativeframeproc (pid 3217) has died: fg  TOP 
+12-09 10:05:00.713   602   628 V WindowManager:         {WCT{RemoteToken{87f379f Task{7fdaceb #13 type=standard 
+A=10210:com.example.nativeframeproc}}} m=CLOSE f=NONE leash=Surface(name=Task=13)/@0xdcd3a43 sb=Rect(0, 0 - 720, 1280) 
+eb=Rect(0, 0 - 720, 1280) d=0 taskParent=-1},
+12-09 10:05:00.827   602  1079 D CoreBackPreview: Window{bce4b19 u0 Splash Screen com.example.nativeframeproc 
+EXITING}: Setting back callback null
+12-09 10:05:00.831   602  2626 W InputManager-JNI: Input channel object 'bce4b19 Splash Screen 
+com.example.nativeframeproc (client)' was disposed without first being removed with the input manager!
+12-09 10:05:01.015   602   631 W ActivityTaskManager: Activity top resumed state loss timeout for 
+ActivityRecord{11b983a u0 com.example.nativeframeproc/.MainActivity t13 f} isExiting}
+
+
